@@ -78,3 +78,4 @@ if(t.id=='imp'){try{const d=JSON.parse(await t.files[0].text());if(!Object.value
 function hash(){if(location.hash.length<2)return;try{const[repo,tok]=JSON.parse(atob(location.hash.slice(1)));if(/^[\w.-]+\/[\w.-]+$/.test(repo)&&tok){C={repo,tok};D={};Q=[];put('pm2_c',C);put('pm2_d',D);put('pm2_q',Q);history.replaceState(0,'',location.pathname)}}catch{}}
 hash();render();sync();setInterval(()=>document.hidden||sync(),8000);addEventListener('online',sync);document.addEventListener('visibilitychange',()=>document.hidden||sync());
 </script></html>
+
