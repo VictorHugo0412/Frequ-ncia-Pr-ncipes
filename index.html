@@ -70,4 +70,3 @@ if(t.dataset.id&&t.value.trim())set(t.dataset.id+'/n',t.value.trim());if(t.datas
 if(t.id=='imp'){try{const d=JSON.parse(await t.files[0].text());if(!Object.values(d).every(m=>m&&typeof m.n=='string'&&Object.keys(m).every(k=>'ncfeo'.includes(k))))throw 0;for(const id in d)if(/^\w+$/.test(id))set(id,d[id]);msg='Dados carregados.';render()}catch{alert('Arquivo inválido')}}};
 render();sync();setInterval(()=>document.hidden||sync(),5000);addEventListener('online',sync);document.addEventListener('visibilitychange',()=>document.hidden||sync());
 </script></html>
-
